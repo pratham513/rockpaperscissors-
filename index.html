@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mihir Gala">
+    <meta name="keywords" content="game,html,javascript,coding,rock,paper scissors">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>Rock Paper Scissors</title>
+</head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7NVHME2F9X"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7NVHME2F9X');
+</script> <!--Google Analytics-->
+<body>
+    <div id="container">
+    <div id="gamecontainer">
+        <h1 id="title">ROCK PAPER SCISSORS</h1>
+    <h1 id="playerchoice">PLAYER : ()</h1>
+    <h1 id="compchoice">COMPUTER : ()</h1>
+    <h1 id="outcome">NOTHING</h1>
+    <h2 id="scoreboard">You : 0 Computer : 0 Draws : 0</h2>
+        <div class="gamebuttons">
+        <button onclick="rockPaperScissors(1)"><img src="images/rock.png" height="128px" width="128px"><h1>Rock</h1></button>
+        <button onclick="rockPaperScissors(2)"><img src="images/paper.png" height="128px" width="128px"><h1>Paper</h1></button>
+        <button onclick="rockPaperScissors(3)"><img src="images/scissos.png" height="128px" width="128px"><h1>Scissors</h1></button>
+    </div>
+        <div class="gamebuttons">
+        <button type="reset" onclick="reset()" class="redbut"><h1>RESET X</h1></button>
+    </div>
+    </div>
+    <p id="footer">version 0.5 by <a href="https://github.com/mihirgala">@mihirgala</a></p>
+</div>
+</body>
+<script src="index.js"></script>
+</html>
